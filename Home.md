@@ -16,8 +16,13 @@ Tutorial:
 
 CUBRID : http://www.cubrid.org/wiki_apis/entry/using-nmg-nhibernate-mappings-generator-with-cubrid
 
+[[https://github.com/rvrn22/nmg/blob/master/Docs/NMG-Table.jpg|alt=Table]]
+
 [[https://github.com/rvrn22/nmg/blob/master/Docs/NMG-Domain.jpg|alt=Domain]]
 
+[[https://github.com/rvrn22/nmg/blob/master/Docs/NMG-Map.jpg|alt=Mapping]]
+
+[[https://github.com/rvrn22/nmg/blob/master/Docs/NMG-Preferences.jpg|alt=Preferences]]
 
 Please raise any feature requests and bugs in the Issue Tracker.
 
