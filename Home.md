@@ -12,10 +12,6 @@ Features:
 7. Its super fast and free. No licensing restrictions.
 8. Option to generate NHibernate or MS validators
 
-Tutorial:
-
-CUBRID : http://blog.cubrid.org:8080/wiki_apis/entry/using-nmg-nhibernate-mappings-generator-with-cubrid
-
 [[https://github.com/rvrn22/nmg/blob/master/Docs/NMG-Table.jpg|alt=Table]]
 
 [[https://github.com/rvrn22/nmg/blob/master/Docs/NMG-Domain.jpg|alt=Domain]]
